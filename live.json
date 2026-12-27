@@ -1,15 +1,16 @@
+```json
 {
-  "videoId": "BuhKbDQzwWo",
-  "link": "https://youtube.com/live/BuhKbDQzwWo",
-  "start": "2027-12-27T13:00:00+01:00",
-  "liveDurationMinutes": 105,
+  "videoId": "wN4vwmLEimA",
+  "link": "https://youtube.com/live/wN4vwmLEimA",
+  "start": "2026-12-27T18:00:00+01:00",
+  "liveDurationMinutes": 180,
   "statusOverride": "",
-  "game": "EA SPORTS FC 26",
-  "episode": "#24",
-  "title": "Odbudować Legendę: Manchester United – Nieznany rywal",
-  "description": "Awans na Wembley już zapewniony! Teraz przed nami walka o kolejne ligowe punkty i losowanie 1/8 finału Ligi Mistrzów. Czy europejskie puchary pokrzyżują nam plany przed derbami Manchesteru?"
+  "game": "OpenOMSI",
+  "episode": "#11",
+  "title": "Jastrzębie-Zdrój",
+  "description": "Pierwsze kilometry po ulicach Jastrzębia-Zdroju! Najkrótsza i najdłuższa linia na mapie, debiut MAN-a A78 oraz elektrycznego Arctic EBB12, a do tego świeżutka aktualizacja OpenOMSI 0.3.64!"
 }
-
+```
 
 
 
